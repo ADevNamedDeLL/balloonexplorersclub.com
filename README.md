@@ -2,7 +2,9 @@
 
 Archived website reconstruction based on the Wayback Machine capture from March 10, 2020.
 
-Original archived page: https://web.archive.org/web/20200310215121/http://www.balloonexplorersclub.com/
+**Click <a href="https://adevnameddell.github.io/barneysvideoresume.com" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
+
+The aim is to retain the original presentation, content, imagery, navigation, and overall layout while keeping recovered assets available locally where possible.
 
 ## Project files
 
