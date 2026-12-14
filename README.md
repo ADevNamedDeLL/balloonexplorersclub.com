@@ -1,3 +1,5 @@
+![Balloon Explorers Club — Website](/images/title_text.png)
+
 # Balloon Explorers Club
 
 Archived website reconstruction based on the Wayback Machine capture from March 10, 2020.
