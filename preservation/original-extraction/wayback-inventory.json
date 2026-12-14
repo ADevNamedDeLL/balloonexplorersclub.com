@@ -1,0 +1,242 @@
+{
+  "config": {
+    "url": "https://www.balloonexplorersclub.com/",
+    "output": "balloonexplorersclub_2020",
+    "timestamp": "20200310215121",
+    "strategy": "nearest",
+    "from_timestamp": null,
+    "to_timestamp": null,
+    "scope_type": "domain",
+    "scope": null,
+    "statuses": [
+      "200",
+      "3xx"
+    ],
+    "mime_types": [],
+    "exclude_mime_types": [],
+    "all_timestamps": false,
+    "external_hosts": [],
+    "external_depth": 0,
+    "external_budget": 0,
+    "discover_javascript": true,
+    "verify_digests": true,
+    "export_warc": false,
+    "workers": 1,
+    "delay": 0.75,
+    "page_size": 5000,
+    "inventory_only": false
+  },
+  "capture_records": 19,
+  "captures": [
+    {
+      "urlkey": "com,balloonexplorersclub)/images/transparent%20copy.gif",
+      "timestamp": "20190620113040",
+      "original": "http://balloonexplorersclub.com/images/transparent%20copy.gif",
+      "mimetype": "image/gif",
+      "statuscode": "200",
+      "digest": "RHMGS4CPFSBVL7RGZDPCTG44TRA7DJK5",
+      "length": "888",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,balloonexplorersclub)/images/balloon_left.jpg",
+      "timestamp": "20190620113041",
+      "original": "http://balloonexplorersclub.com/images/balloon_left.jpg",
+      "mimetype": "image/jpeg",
+      "statuscode": "200",
+      "digest": "MWXYRWFZWVGCAYWUG5GCEMBEJDAFR6AJ",
+      "length": "49076",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,balloonexplorersclub)/images/title_text.gif",
+      "timestamp": "20190620113041",
+      "original": "http://balloonexplorersclub.com/images/title_text.gif",
+      "mimetype": "image/gif",
+      "statuscode": "200",
+      "digest": "FVSRD3ZSD76JAEJZMH4YXURIQJF52KKQ",
+      "length": "32878",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,balloonexplorersclub)/favicon.ico",
+      "timestamp": "20190620113042",
+      "original": "http://balloonexplorersclub.com/favicon.ico",
+      "mimetype": "image/x-icon",
+      "statuscode": "200",
+      "digest": "3X7EWF3BQOPZMCENGK6EUUDJS62OCGO7",
+      "length": "1452",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,balloonexplorersclub)/images/lvm_web.jpg",
+      "timestamp": "20190620113043",
+      "original": "http://balloonexplorersclub.com/images/LVM_web.jpg",
+      "mimetype": "image/jpeg",
+      "statuscode": "200",
+      "digest": "HSHWG7S4RGUS5QKDH245EI3DXQFRIPYY",
+      "length": "120839",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,balloonexplorersclub)/interview.htm",
+      "timestamp": "20191015234116",
+      "original": "http://balloonexplorersclub.com/interview.htm",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "2W3YKRXDBWLDYZUMAF772J4ZW7LKJIOO",
+      "length": "3816",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,balloonexplorersclub)/",
+      "timestamp": "20191210042122",
+      "original": "http://balloonexplorersclub.com/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "YKIDAXE7OL3UNJTMSQARKT5CHX4QGD2L",
+      "length": "3033",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,balloonexplorersclub)/",
+      "timestamp": "20200108041845",
+      "original": "http://www.balloonexplorersclub.com/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "YKIDAXE7OL3UNJTMSQARKT5CHX4QGD2L",
+      "length": "3017",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,balloonexplorersclub)/favicon.ico",
+      "timestamp": "20200108120827",
+      "original": "http://www.balloonexplorersclub.com/favicon.ico",
+      "mimetype": "image/x-icon",
+      "statuscode": "200",
+      "digest": "3X7EWF3BQOPZMCENGK6EUUDJS62OCGO7",
+      "length": "1453",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,balloonexplorersclub)/images/lvm_web.jpg",
+      "timestamp": "20200108120827",
+      "original": "http://www.balloonexplorersclub.com/images/LVM_web.jpg",
+      "mimetype": "image/jpeg",
+      "statuscode": "200",
+      "digest": "HSHWG7S4RGUS5QKDH245EI3DXQFRIPYY",
+      "length": "120839",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,balloonexplorersclub)/images/balloon_left.jpg",
+      "timestamp": "20200108120827",
+      "original": "http://www.balloonexplorersclub.com/images/balloon_left.jpg",
+      "mimetype": "image/jpeg",
+      "statuscode": "200",
+      "digest": "MWXYRWFZWVGCAYWUG5GCEMBEJDAFR6AJ",
+      "length": "49086",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,balloonexplorersclub)/images/title_text.gif",
+      "timestamp": "20200108120827",
+      "original": "http://www.balloonexplorersclub.com/images/title_text.gif",
+      "mimetype": "image/gif",
+      "statuscode": "200",
+      "digest": "FVSRD3ZSD76JAEJZMH4YXURIQJF52KKQ",
+      "length": "32882",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,balloonexplorersclub)/images/transparent%20copy.gif",
+      "timestamp": "20200108120827",
+      "original": "http://www.balloonexplorersclub.com/images/transparent%20copy.gif",
+      "mimetype": "image/gif",
+      "statuscode": "200",
+      "digest": "RHMGS4CPFSBVL7RGZDPCTG44TRA7DJK5",
+      "length": "892",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,balloonexplorersclub)/interview.htm",
+      "timestamp": "20200224141125",
+      "original": "http://www.balloonexplorersclub.com:80/interview.htm",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "2W3YKRXDBWLDYZUMAF772J4ZW7LKJIOO",
+      "length": "3490",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,balloonexplorersclub)/",
+      "timestamp": "20200310193245",
+      "original": "http://balloonexplorersclub.com:80/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "YKIDAXE7OL3UNJTMSQARKT5CHX4QGD2L",
+      "length": "2711",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,balloonexplorersclub)/",
+      "timestamp": "20200310215121",
+      "original": "http://www.balloonexplorersclub.com:80/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "YKIDAXE7OL3UNJTMSQARKT5CHX4QGD2L",
+      "length": "2709",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,balloonexplorersclub)/interview.htm",
+      "timestamp": "20200310215126",
+      "original": "http://balloonexplorersclub.com:80/interview.htm",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "2W3YKRXDBWLDYZUMAF772J4ZW7LKJIOO",
+      "length": "3484",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,balloonexplorersclub)/interview.htm",
+      "timestamp": "20210224150601",
+      "original": "http://www.balloonexplorersclub.com/interview.htm",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "2W3YKRXDBWLDYZUMAF772J4ZW7LKJIOO",
+      "length": "3229",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "com,balloonexplorersclub)/",
+      "timestamp": "20210731052453",
+      "original": "https://balloonexplorersclub.com/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "YJHURH7CWTZUMZO24KWBBU5XVBQYFABB",
+      "length": "2418",
+      "source": "scope",
+      "depth": 0
+    }
+  ],
+  "missing_for_snapshot_strategy": []
+}

@@ -1,0 +1,326 @@
+[
+  {
+    "url": "http://balloonexplorersclub.com/images/transparent copy.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://balloonexplorersclub.com/interview.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://balloonexplorersclub.com:80/favicon.ico",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://balloonexplorersclub.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://balloonexplorersclub.com:80/images/LVM_web.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://balloonexplorersclub.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://balloonexplorersclub.com:80/images/balloon_left.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://balloonexplorersclub.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://balloonexplorersclub.com:80/images/title_text.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://balloonexplorersclub.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://balloonexplorersclub.com:80/images/transparent copy.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://balloonexplorersclub.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://en.wikipedia.org/wiki/Lorenzo_von_Matterhorn",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://balloonexplorersclub.com/interview.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://outlook.office.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.balloonexplorersclub.com",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://balloonexplorersclub.com/interview.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.balloonexplorersclub.com/images/transparent copy.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.balloonexplorersclub.com:80/favicon.ico",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.balloonexplorersclub.com:80/interview.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.balloonexplorersclub.com:80/images/LVM_web.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.balloonexplorersclub.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.balloonexplorersclub.com:80/images/balloon_left.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.balloonexplorersclub.com:80/interview.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.balloonexplorersclub.com:80/images/title_text.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.balloonexplorersclub.com:80/interview.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.balloonexplorersclub.com:80/images/transparent copy.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.balloonexplorersclub.com:80/interview.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://balloonexplorersclub.com/interview.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.extremitiesquarterly.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://balloonexplorersclub.com/interview.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.myspace.com/lorenzovonmatterhorn",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://balloonexplorersclub.com/interview.htm",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/css/custom.css?version=4.0",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/css/semantic.min.css",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/gateworks.html",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/images/aspera.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/images/box.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/images/cvs.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/images/doczilla.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/images/e-mail.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/images/gateworks.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/images/map.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/images/matv.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/images/menus.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/images/mobile.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/images/myapps.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/images/okta.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/images/password.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/images/protect-your-inbox.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/images/resources-new.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/images/studio-production-systems.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/images/support.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/index.html",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/javascript/semantic.min.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/menus.html",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/news.html",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://balloonexplorersclub.com/static/matv-lineup.pdf",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://charles.studio.disney.com/aspera/faspex",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://myapplications.microsoft.com/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://passwordreset.microsoftonline.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://support.wdtvs.com/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://tcft.foxinc.com:11800/f?p=103",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://tv.foxinc.com:8080/television-production-mobile-web/index.jsf",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://tv.foxinc.com:8080/television-production-web/index.jsf",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://tvbyfox.okta.com/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://tvbyfox.okta.com/app/tvbyfox_informationportal_1/exkcax0hxgGQF8bop0x7/sso/saml",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://wayfinder.fox",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://wdtvs.app.box.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://balloonexplorersclub.com/",
+    "depth": 1
+  }
+]
