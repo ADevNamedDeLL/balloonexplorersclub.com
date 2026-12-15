@@ -1,4 +1,4 @@
-![Balloon Explorers Club — Website](/images/title_text.png)
+![Balloon Explorers Club — Website](/images/site.png)
 
 # Balloon Explorers Club
 
