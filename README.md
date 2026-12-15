@@ -16,7 +16,7 @@ The aim is to retain the original presentation, content, imagery, navigation, an
 - `favicon.ico` — Recovered site favicon.
 - `preservation/original-extraction/` — Preserved downloaded source files, capture variants, URL map, inventory, report, and missing-resource record.
 
-## Run locally
+## Or Run locally
 
 Open `index.html` in a browser, or run a local server from this directory:
 
